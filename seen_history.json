@@ -56,7 +56,12 @@
     "2611.30025",
     "2611.30723",
     "2611.27112",
-    "2611.30494"
+    "2611.30494",
+    "2611.34782",
+    "2611.30483",
+    "2611.32238",
+    "2611.34719",
+    "2611.34232"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -118,7 +123,12 @@
     "https://www.producthunt.com/products/opencrawl",
     "https://www.producthunt.com/products/stacktrace",
     "https://www.producthunt.com/products/rankthesearch",
-    "https://www.producthunt.com/products/wender"
+    "https://www.producthunt.com/products/wender",
+    "https://calyban.com/",
+    "https://www.producthunt.com/products/context-dev",
+    "https://github.com/webbrain-one/webbrain",
+    "https://compunity.ai/",
+    "https://github.com/loayabdalslam/HR-AGENT"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -149,7 +159,9 @@
     "WNHac8LYzKQ",
     "ufvSPf329pA",
     "7YLqyt5lCXg",
-    "TbKkN1cesTo"
+    "TbKkN1cesTo",
+    "gN_3rAJqd2E",
+    "2e0fJekCBxk"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -206,7 +218,11 @@
     "https://fleetlayer.ai/",
     "https://sessiongraph.ai/",
     "https://github.com/skeeto/prospero",
-    "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
+    "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+    "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
