@@ -61,7 +61,12 @@
     "2611.30483",
     "2611.32238",
     "2611.34719",
-    "2611.34232"
+    "2611.34232",
+    "2611.37118",
+    "2611.37942",
+    "2611.34430",
+    "2611.37946",
+    "2611.33560"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -128,7 +133,12 @@
     "https://www.producthunt.com/products/context-dev",
     "https://github.com/webbrain-one/webbrain",
     "https://compunity.ai/",
-    "https://github.com/loayabdalslam/HR-AGENT"
+    "https://github.com/loayabdalslam/HR-AGENT",
+    "https://www.producthunt.com/products/parallel-4",
+    "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+    "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+    "https://www.producthunt.com/products/heydot",
+    "https://www.producthunt.com/products/dekho-ui-models"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -161,7 +171,9 @@
     "7YLqyt5lCXg",
     "TbKkN1cesTo",
     "gN_3rAJqd2E",
-    "2e0fJekCBxk"
+    "2e0fJekCBxk",
+    "jo_o7Z5_GWs",
+    "MM2nhUsAY0o"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -222,7 +234,12 @@
     "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
     "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
     "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-    "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+    "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+    "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+    "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+    "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -256,6 +273,7 @@
     "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
     "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
     "https://snyk.io/blog/secure-ai-coding-agents-nvidia-openshell/",
-    "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "https://www.stepsecurity.io/blog/wfx-loot-campaign-update-30-november-2026"
   ]
 }
