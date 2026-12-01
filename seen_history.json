@@ -66,7 +66,12 @@
     "2611.37942",
     "2611.34430",
     "2611.37946",
-    "2611.33560"
+    "2611.33560",
+    "2611.40161",
+    "2611.33368",
+    "2611.41420",
+    "2611.35456",
+    "2611.41862"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -138,7 +143,12 @@
     "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
     "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
     "https://www.producthunt.com/products/heydot",
-    "https://www.producthunt.com/products/dekho-ui-models"
+    "https://www.producthunt.com/products/dekho-ui-models",
+    "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+    "https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/",
+    "https://www.producthunt.com/products/tend-6",
+    "https://www.producthunt.com/products/orthogonal",
+    "https://www.producthunt.com/products/aws-quick-docs-sheets-slides"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -173,7 +183,10 @@
     "gN_3rAJqd2E",
     "2e0fJekCBxk",
     "jo_o7Z5_GWs",
-    "MM2nhUsAY0o"
+    "MM2nhUsAY0o",
+    "1n2Ia2WWM84",
+    "7t-cUDouVkw",
+    "8p9Ba2fvizM"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -239,7 +252,12 @@
     "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
     "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
     "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-    "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+    "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+    "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+    "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -274,6 +292,10 @@
     "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
     "https://snyk.io/blog/secure-ai-coding-agents-nvidia-openshell/",
     "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-    "https://www.stepsecurity.io/blog/wfx-loot-campaign-update-30-november-2026"
+    "https://www.stepsecurity.io/blog/wfx-loot-campaign-update-30-november-2026",
+    "https://www.stepsecurity.io/blog/developer-github-cicd-cloud-attack-path",
+    "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+    "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
   ]
 }
