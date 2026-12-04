@@ -76,7 +76,12 @@
     "2611.38485",
     "2611.36290",
     "2611.31621",
-    "2612.01086"
+    "2612.01086",
+    "2612.05675",
+    "2612.03306",
+    "2611.32562",
+    "2612.00725",
+    "2612.01893"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -158,7 +163,12 @@
     "https://simonwillison.net/2026/Dec/2/datasette/",
     "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
     "https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead/",
-    "https://www.producthunt.com/products/wafflenote"
+    "https://www.producthunt.com/products/wafflenote",
+    "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+    "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+    "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/",
+    "https://www.producthunt.com/products/clipzo",
+    "https://simonwillison.net/2026/Dec/3/matthew-prince/"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -199,7 +209,10 @@
     "8p9Ba2fvizM",
     "t6p1rKll2BM",
     "f-D4266zN_U",
-    "78uR65ljtUU"
+    "78uR65ljtUU",
+    "21nNieRNHdI",
+    "zYLb-NUa4eE",
+    "69lmLakvDdE"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -275,7 +288,12 @@
     "https://therightsmonster.org/",
     "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
     "https://openai.com/index/the-demand-for-frontier-intelligence",
-    "https://openai.com/business/customer-stories/leave-a-nest"
+    "https://openai.com/business/customer-stories/leave-a-nest",
+    "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "https://huggingface.co/blog/qwen4",
+    "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+    "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -318,6 +336,10 @@
     "https://www.stepsecurity.io/blog/trojanpony-fake-ai-agent-skill-forks-analysis",
     "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
     "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-    "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide"
+    "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+    "https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions",
+    "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "https://snyk.io/blog/django4shell-cve-2026-124827-geodjango-rasterfield/",
+    "https://snyk.io/blog/agentic-offensive-frameworks-ai-pentester-safety/"
   ]
 }
