@@ -81,7 +81,12 @@
     "2612.03306",
     "2611.32562",
     "2612.00725",
-    "2612.01893"
+    "2612.01893",
+    "2612.04936",
+    "2610.10703",
+    "2612.02599",
+    "2612.06280",
+    "2612.06207"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -168,7 +173,12 @@
     "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
     "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/",
     "https://www.producthunt.com/products/clipzo",
-    "https://simonwillison.net/2026/Dec/3/matthew-prince/"
+    "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+    "https://github.com/bluelikeness/roundtable-agent",
+    "https://github.com/akadeepesh/contextzip",
+    "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+    "https://uikits.tech",
+    "https://github.com/ashwnn/pulse"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -212,7 +222,10 @@
     "78uR65ljtUU",
     "21nNieRNHdI",
     "zYLb-NUa4eE",
-    "69lmLakvDdE"
+    "69lmLakvDdE",
+    "FZcj_5EorEU",
+    "ESTdF_XFAYM",
+    "O2NZbIlHUB4"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -293,7 +306,12 @@
     "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
     "https://huggingface.co/blog/qwen4",
     "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-    "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
+    "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+    "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -340,6 +358,10 @@
     "https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions",
     "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
     "https://snyk.io/blog/django4shell-cve-2026-124827-geodjango-rasterfield/",
-    "https://snyk.io/blog/agentic-offensive-frameworks-ai-pentester-safety/"
+    "https://snyk.io/blog/agentic-offensive-frameworks-ai-pentester-safety/",
+    "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "https://snyk.io/blog/nsa-post-quantum-cryptography-inventory-cbom/",
+    "https://snyk.io/blog/evo-dependency-firewall-open-preview/",
+    "https://snyk.io/blog/snyk-named-leader-2026-gartner-magic-quadrant-application-security-testing/"
   ]
 }
