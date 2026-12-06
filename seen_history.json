@@ -86,7 +86,12 @@
     "2610.10703",
     "2612.02599",
     "2612.06280",
-    "2612.06207"
+    "2612.06207",
+    "2612.04874",
+    "2612.02295",
+    "2611.33145",
+    "2603.26738",
+    "2611.36740"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -178,7 +183,12 @@
     "https://github.com/akadeepesh/contextzip",
     "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
     "https://uikits.tech",
-    "https://github.com/ashwnn/pulse"
+    "https://github.com/ashwnn/pulse",
+    "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+    "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+    "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+    "https://simonwillison.net/2026/Dec/4/talk-python/",
+    "https://simonwillison.net/2026/Dec/4/datasette-lite/"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -225,7 +235,9 @@
     "69lmLakvDdE",
     "FZcj_5EorEU",
     "ESTdF_XFAYM",
-    "O2NZbIlHUB4"
+    "O2NZbIlHUB4",
+    "q89YH3uDUY8",
+    "mBu_db35RcI"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -311,7 +323,12 @@
     "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
     "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
     "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-    "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+    "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+    "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+    "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -362,6 +379,10 @@
     "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
     "https://snyk.io/blog/nsa-post-quantum-cryptography-inventory-cbom/",
     "https://snyk.io/blog/evo-dependency-firewall-open-preview/",
-    "https://snyk.io/blog/snyk-named-leader-2026-gartner-magic-quadrant-application-security-testing/"
+    "https://snyk.io/blog/snyk-named-leader-2026-gartner-magic-quadrant-application-security-testing/",
+    "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+    "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+    "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
   ]
 }
