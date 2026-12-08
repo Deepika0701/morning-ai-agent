@@ -96,7 +96,12 @@
     "2612.05699",
     "2612.04855",
     "2611.39249",
-    "2611.33165"
+    "2611.33165",
+    "2612.10857",
+    "2611.35666",
+    "2612.07385",
+    "2612.10884",
+    "2612.07500"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -198,7 +203,12 @@
     "https://github.com/Bhanuj-AI/context-coherence",
     "https://bayang.adhikasp.id/",
     "https://github.com/ixchio/nakedeye",
-    "https://github.com/d4n-larsson/volang"
+    "https://github.com/d4n-larsson/volang",
+    "https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform/",
+    "https://www.producthunt.com/products/chord-26f2cf60-82ea-4d50-84eb-b9223cceef36",
+    "https://www.producthunt.com/products/exaflop-by-luminal",
+    "https://www.producthunt.com/products/vouch-4",
+    "https://www.producthunt.com/products/reflex-5"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -248,7 +258,10 @@
     "O2NZbIlHUB4",
     "q89YH3uDUY8",
     "mBu_db35RcI",
-    "msX_xrSKo0Y"
+    "msX_xrSKo0Y",
+    "wWvvTEZN1SU",
+    "2EyvKdkSy0M",
+    "IK9YQrcP9K8"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -344,7 +357,12 @@
     "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
     "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
     "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-    "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+    "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+    "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+    "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+    "https://openai.com/index/millennium-expands-openai-access",
+    "https://huggingface.co/blog/ssh-post-quantum"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -401,6 +419,10 @@
     "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
     "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
     "https://www.stepsecurity.io/blog/pipedream-security-incident",
-    "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+    "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+    "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+    "https://www.stepsecurity.io/blog/harden-runner-monitors-github-agentic-workflows",
+    "https://www.stepsecurity.io/blog/introducing-on-device-firewall-block-public-registries-and-malicious-domains-on-developer-machines",
+    "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
   ]
 }
