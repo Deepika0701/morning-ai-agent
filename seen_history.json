@@ -101,7 +101,12 @@
     "2611.35666",
     "2612.07385",
     "2612.10884",
-    "2612.07500"
+    "2612.07500",
+    "2612.11879",
+    "2612.11416",
+    "2612.13358",
+    "2612.13564",
+    "2612.11873"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -208,7 +213,12 @@
     "https://www.producthunt.com/products/chord-26f2cf60-82ea-4d50-84eb-b9223cceef36",
     "https://www.producthunt.com/products/exaflop-by-luminal",
     "https://www.producthunt.com/products/vouch-4",
-    "https://www.producthunt.com/products/reflex-5"
+    "https://www.producthunt.com/products/reflex-5",
+    "https://simonwillison.net/2026/Dec/9/datasette/",
+    "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+    "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+    "https://simonwillison.net/2026/Dec/8/earshot/",
+    "https://www.producthunt.com/products/canva"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -261,7 +271,9 @@
     "msX_xrSKo0Y",
     "wWvvTEZN1SU",
     "2EyvKdkSy0M",
-    "IK9YQrcP9K8"
+    "IK9YQrcP9K8",
+    "kVrbqGu1NQM",
+    "JPt21ArQ8Ec"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -362,7 +374,12 @@
     "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
     "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
     "https://openai.com/index/millennium-expands-openai-access",
-    "https://huggingface.co/blog/ssh-post-quantum"
+    "https://huggingface.co/blog/ssh-post-quantum",
+    "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+    "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+    "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+    "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+    "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -423,6 +440,10 @@
     "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
     "https://www.stepsecurity.io/blog/harden-runner-monitors-github-agentic-workflows",
     "https://www.stepsecurity.io/blog/introducing-on-device-firewall-block-public-registries-and-malicious-domains-on-developer-machines",
-    "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+    "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "https://snyk.io/blog/180-run-security-benchmark-cursor/",
+    "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+    "https://www.stepsecurity.io/blog/mops-stealer-detection-claude-developer-machines",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08"
   ]
 }
