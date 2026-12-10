@@ -106,7 +106,12 @@
     "2612.11416",
     "2612.13358",
     "2612.13564",
-    "2612.11873"
+    "2612.11873",
+    "2612.14001",
+    "2612.14050",
+    "2611.41556",
+    "2612.11711",
+    "2612.11940"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -218,7 +223,12 @@
     "https://simonwillison.net/2026/Dec/9/dbshare-town/",
     "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
     "https://simonwillison.net/2026/Dec/8/earshot/",
-    "https://www.producthunt.com/products/canva"
+    "https://www.producthunt.com/products/canva",
+    "https://www.cncf.io/blog/2026/12/10/more-than-fake-nodes-who-uses-kwok-and-how/",
+    "https://www.cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation/",
+    "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+    "https://simonwillison.net/2026/Dec/10/donate/",
+    "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -273,7 +283,9 @@
     "2EyvKdkSy0M",
     "IK9YQrcP9K8",
     "kVrbqGu1NQM",
-    "JPt21ArQ8Ec"
+    "JPt21ArQ8Ec",
+    "wXlJDgr3r3s",
+    "lF3RKmMJhHI"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -379,7 +391,12 @@
     "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
     "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
     "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-    "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"
+    "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+    "https://deepmind.google/blog/introducing-gemini-transcribe-live-1-and-gemini-transcribe-1/",
+    "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+    "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+    "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+    "https://huggingface.co/blog/allenai/google-cloud-neurips"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -444,6 +461,10 @@
     "https://snyk.io/blog/180-run-security-benchmark-cursor/",
     "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
     "https://www.stepsecurity.io/blog/mops-stealer-detection-claude-developer-machines",
-    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08"
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"
   ]
 }
