@@ -111,7 +111,12 @@
     "2612.14050",
     "2611.41556",
     "2612.11711",
-    "2612.11940"
+    "2612.11940",
+    "2612.14114",
+    "2612.17284",
+    "2611.38678",
+    "2612.15931",
+    "2612.16508"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -228,7 +233,12 @@
     "https://www.cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation/",
     "https://simonwillison.net/2026/Dec/10/claude-model-4/",
     "https://simonwillison.net/2026/Dec/10/donate/",
-    "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/"
+    "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+    "https://github.com/A79-ai/ampup-memory",
+    "https://github.com/kakiadev/epicenter",
+    "https://github.com/ramongougis/sublock",
+    "https://github.com/akshaysharma1088/dataranger",
+    "https://github.com/pandra-io/pandra/"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -285,7 +295,10 @@
     "kVrbqGu1NQM",
     "JPt21ArQ8Ec",
     "wXlJDgr3r3s",
-    "lF3RKmMJhHI"
+    "lF3RKmMJhHI",
+    "_3gYwLZ-9Ms",
+    "zuZvZBu6YiA",
+    "QGT3zR8XKfg"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -396,7 +409,12 @@
     "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
     "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
     "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-    "https://huggingface.co/blog/allenai/google-cloud-neurips"
+    "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+    "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -465,6 +483,10 @@
     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
-    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+    "https://www.stepsecurity.io/blog/secure-registry-now-supports-the-terraform-registry-protect-your-infrastructure-from-compromised-providers-and-modules",
+    "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+    "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+    "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
   ]
 }
