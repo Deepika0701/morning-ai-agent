@@ -116,7 +116,12 @@
     "2612.17284",
     "2611.38678",
     "2612.15931",
-    "2612.16508"
+    "2612.16508",
+    "2612.09231",
+    "2612.08451",
+    "2612.13194",
+    "2612.16694",
+    "2612.16400"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -238,7 +243,12 @@
     "https://github.com/kakiadev/epicenter",
     "https://github.com/ramongougis/sublock",
     "https://github.com/akshaysharma1088/dataranger",
-    "https://github.com/pandra-io/pandra/"
+    "https://github.com/pandra-io/pandra/",
+    "https://www.producthunt.com/products/poko",
+    "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+    "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+    "https://www.producthunt.com/products/openai",
+    "https://simonwillison.net/2026/Dec/11/datasette-graphql/"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -414,7 +424,12 @@
     "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
     "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
     "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+    "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -487,6 +502,10 @@
     "https://www.stepsecurity.io/blog/secure-registry-now-supports-the-terraform-registry-protect-your-infrastructure-from-compromised-providers-and-modules",
     "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
     "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
-    "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+    "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
   ]
 }
