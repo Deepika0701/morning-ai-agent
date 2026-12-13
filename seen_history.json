@@ -121,7 +121,12 @@
     "2612.08451",
     "2612.13194",
     "2612.16694",
-    "2612.16400"
+    "2612.16400",
+    "2612.07307",
+    "2609.38492",
+    "2612.17132",
+    "2612.16118",
+    "2612.15277"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -248,7 +253,12 @@
     "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
     "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
     "https://www.producthunt.com/products/openai",
-    "https://simonwillison.net/2026/Dec/11/datasette-graphql/"
+    "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+    "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+    "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+    "https://www.producthunt.com/products/littlepost",
+    "https://www.producthunt.com/products/free-ai-mastering",
+    "https://www.producthunt.com/products/docsalot-2"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -308,7 +318,8 @@
     "lF3RKmMJhHI",
     "_3gYwLZ-9Ms",
     "zuZvZBu6YiA",
-    "QGT3zR8XKfg"
+    "QGT3zR8XKfg",
+    "HcaejOboGlk"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -429,7 +440,12 @@
     "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
     "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
     "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -506,6 +522,10 @@
     "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
-    "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
+    "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+    "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+    "https://www.stepsecurity.io/blog/fivetran-ci-secret-theft-timeline",
+    "https://www.stepsecurity.io/blog/hcp-terraform-unauthorized-access-find-and-block-hashicorp-cloud-usage",
+    "https://snyk.io/blog/contained-and-visible-bringing-agentic-development-security-and-dependency-firewall-into-docker/"
   ]
 }
