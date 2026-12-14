@@ -126,7 +126,12 @@
     "2609.38492",
     "2612.17132",
     "2612.16118",
-    "2612.15277"
+    "2612.15277",
+    "2612.16826",
+    "2612.17597",
+    "2612.18003",
+    "2612.13763",
+    "2612.15199"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -258,7 +263,12 @@
     "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
     "https://www.producthunt.com/products/littlepost",
     "https://www.producthunt.com/products/free-ai-mastering",
-    "https://www.producthunt.com/products/docsalot-2"
+    "https://www.producthunt.com/products/docsalot-2",
+    "https://www.cncf.io/blog/2026/12/14/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company/",
+    "https://www.producthunt.com/products/enio",
+    "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "https://www.producthunt.com/products/google-antigravity"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -445,7 +455,12 @@
     "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
     "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
     "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-    "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "https://openai.com/index/norad-tracks-santa-2026",
+    "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+    "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+    "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+    "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -526,6 +541,10 @@
     "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
     "https://www.stepsecurity.io/blog/fivetran-ci-secret-theft-timeline",
     "https://www.stepsecurity.io/blog/hcp-terraform-unauthorized-access-find-and-block-hashicorp-cloud-usage",
-    "https://snyk.io/blog/contained-and-visible-bringing-agentic-development-security-and-dependency-firewall-into-docker/"
+    "https://snyk.io/blog/contained-and-visible-bringing-agentic-development-security-and-dependency-firewall-into-docker/",
+    "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+    "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+    "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+    "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/"
   ]
 }
