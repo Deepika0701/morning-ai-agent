@@ -131,7 +131,12 @@
     "2612.17597",
     "2612.18003",
     "2612.13763",
-    "2612.15199"
+    "2612.15199",
+    "2612.10446",
+    "2612.17933",
+    "2612.22806",
+    "2612.18291",
+    "2612.06975"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -268,7 +273,12 @@
     "https://www.producthunt.com/products/enio",
     "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
     "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-    "https://www.producthunt.com/products/google-antigravity"
+    "https://www.producthunt.com/products/google-antigravity",
+    "https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/",
+    "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+    "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+    "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/",
+    "https://www.producthunt.com/products/nuv1"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -329,7 +339,10 @@
     "_3gYwLZ-9Ms",
     "zuZvZBu6YiA",
     "QGT3zR8XKfg",
-    "HcaejOboGlk"
+    "HcaejOboGlk",
+    "07CPHWmm988",
+    "cg-hhrSNXtg",
+    "-8I-Vfmd66Q"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -460,7 +473,12 @@
     "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
     "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
     "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-    "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/"
+    "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+    "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+    "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+    "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+    "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -545,6 +563,10 @@
     "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
     "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
     "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-    "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/"
+    "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+    "https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce",
+    "https://www.stepsecurity.io/blog/bex-co-bex-compromise",
+    "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08"
   ]
 }
