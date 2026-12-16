@@ -136,7 +136,12 @@
     "2612.17933",
     "2612.22806",
     "2612.18291",
-    "2612.06975"
+    "2612.06975",
+    "2612.21921",
+    "2612.20089",
+    "2612.18018",
+    "2612.20218",
+    "2612.24482"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -278,7 +283,12 @@
     "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
     "https://simonwillison.net/2026/Dec/15/hn-50906511/",
     "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/",
-    "https://www.producthunt.com/products/nuv1"
+    "https://www.producthunt.com/products/nuv1",
+    "https://www.cncf.io/blog/2026/12/16/the-neuroinclusive-social-contract-one-year-of-neurodiversity-in-the-cloud-native-ecosystem/",
+    "https://simonwillison.net/2026/Dec/16/datasette/",
+    "https://www.producthunt.com/products/opendive-2",
+    "https://www.producthunt.com/products/willow-voice",
+    "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -342,7 +352,8 @@
     "HcaejOboGlk",
     "07CPHWmm988",
     "cg-hhrSNXtg",
-    "-8I-Vfmd66Q"
+    "-8I-Vfmd66Q",
+    "b4smxP8kHJo"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -478,7 +489,12 @@
     "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
     "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
     "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-    "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
+    "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+    "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+    "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+    "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -567,6 +583,10 @@
     "https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce",
     "https://www.stepsecurity.io/blog/bex-co-bex-compromise",
     "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08"
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+    "https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05"
   ]
 }
