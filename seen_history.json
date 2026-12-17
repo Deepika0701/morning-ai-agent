@@ -141,7 +141,12 @@
     "2612.20089",
     "2612.18018",
     "2612.20218",
-    "2612.24482"
+    "2612.24482",
+    "2612.19034",
+    "2612.26249",
+    "2612.27229",
+    "2612.07094",
+    "2611.09218"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -288,7 +293,12 @@
     "https://simonwillison.net/2026/Dec/16/datasette/",
     "https://www.producthunt.com/products/opendive-2",
     "https://www.producthunt.com/products/willow-voice",
-    "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
+    "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+    "https://www.producthunt.com/products/hermes-4",
+    "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+    "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+    "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+    "https://www.producthunt.com/products/mailspring"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -353,7 +363,8 @@
     "07CPHWmm988",
     "cg-hhrSNXtg",
     "-8I-Vfmd66Q",
-    "b4smxP8kHJo"
+    "b4smxP8kHJo",
+    "CLvemZ1GMH8"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -494,7 +505,12 @@
     "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
     "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
     "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-    "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "https://wisdomtable.ai/",
+    "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -587,6 +603,10 @@
     "https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline",
     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05"
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+    "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+    "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+    "https://snyk.io/blog/building-snyk-software-factory-ai-agents/",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11"
   ]
 }
