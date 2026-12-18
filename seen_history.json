@@ -146,7 +146,12 @@
     "2612.26249",
     "2612.27229",
     "2612.07094",
-    "2611.09218"
+    "2611.09218",
+    "2612.29446",
+    "2612.29360",
+    "2612.26210",
+    "2612.28819",
+    "2612.29300"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -298,7 +303,12 @@
     "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
     "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
     "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-    "https://www.producthunt.com/products/mailspring"
+    "https://www.producthunt.com/products/mailspring",
+    "https://github.com/prokurorus/local-ai-assistant-blueprint",
+    "https://simonwillison.net/2026/Dec/18/hang-xu/",
+    "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+    "https://forge-independent.netly.workers.dev/",
+    "https://www.producthunt.com/products/tinysearch"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -364,7 +374,8 @@
     "cg-hhrSNXtg",
     "-8I-Vfmd66Q",
     "b4smxP8kHJo",
-    "CLvemZ1GMH8"
+    "CLvemZ1GMH8",
+    "FQrDeXZF3-A"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -510,7 +521,12 @@
     "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
     "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
     "https://wisdomtable.ai/",
-    "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+    "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -607,6 +623,10 @@
     "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
     "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
     "https://snyk.io/blog/building-snyk-software-factory-ai-agents/",
-    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11"
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+    "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
   ]
 }
