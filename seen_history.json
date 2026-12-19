@@ -151,7 +151,12 @@
     "2612.29360",
     "2612.26210",
     "2612.28819",
-    "2612.29300"
+    "2612.29300",
+    "2612.23707",
+    "2612.22924",
+    "2612.27739",
+    "2612.28290",
+    "2612.29393"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -308,7 +313,12 @@
     "https://simonwillison.net/2026/Dec/18/hang-xu/",
     "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
     "https://forge-independent.netly.workers.dev/",
-    "https://www.producthunt.com/products/tinysearch"
+    "https://www.producthunt.com/products/tinysearch",
+    "https://github.com/inoion/synthetic-stock-index",
+    "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
+    "https://hackwing.domij.info",
+    "https://mcpgate-cloud.fly.dev/login",
+    "https://agentsplit.net"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -375,7 +385,9 @@
     "-8I-Vfmd66Q",
     "b4smxP8kHJo",
     "CLvemZ1GMH8",
-    "FQrDeXZF3-A"
+    "FQrDeXZF3-A",
+    "_ZH7srJVw20",
+    "wbRudJPOFG4"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -526,7 +538,12 @@
     "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
     "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
     "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-    "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+    "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -627,6 +644,10 @@
     "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
-    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+    "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+    "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+    "https://snyk.io/blog/evo-cbom-post-quantum-benchmark/",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
   ]
 }
