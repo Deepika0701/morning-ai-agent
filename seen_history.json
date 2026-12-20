@@ -156,7 +156,12 @@
     "2612.22924",
     "2612.27739",
     "2612.28290",
-    "2612.29393"
+    "2612.29393",
+    "2612.25628",
+    "2612.29367",
+    "2612.28528",
+    "2612.28106",
+    "2612.29445"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -318,7 +323,12 @@
     "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
     "https://hackwing.domij.info",
     "https://mcpgate-cloud.fly.dev/login",
-    "https://agentsplit.net"
+    "https://agentsplit.net",
+    "https://www.producthunt.com/products/tarry",
+    "https://simonwillison.net/2026/Dec/19/datasette-io/",
+    "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+    "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+    "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -543,7 +553,12 @@
     "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
     "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
     "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-    "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+    "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+    "https://www.theverge.com/tech/1059462/best-things-installer-2026"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -648,6 +663,10 @@
     "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
     "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
     "https://snyk.io/blog/evo-cbom-post-quantum-benchmark/",
-    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+    "https://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+    "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
   ]
 }
