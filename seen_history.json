@@ -161,7 +161,12 @@
     "2612.29367",
     "2612.28528",
     "2612.28106",
-    "2612.29445"
+    "2612.29445",
+    "2612.30465",
+    "2612.13841",
+    "2612.19990",
+    "2612.29558",
+    "2612.31059"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -328,7 +333,12 @@
     "https://simonwillison.net/2026/Dec/19/datasette-io/",
     "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
     "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-    "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"
+    "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+    "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+    "https://www.producthunt.com/products/raycast",
+    "https://www.producthunt.com/products/descript",
+    "https://www.producthunt.com/products/screpy",
+    "https://www.producthunt.com/products/agentweb-3"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -397,7 +407,9 @@
     "CLvemZ1GMH8",
     "FQrDeXZF3-A",
     "_ZH7srJVw20",
-    "wbRudJPOFG4"
+    "wbRudJPOFG4",
+    "Ghu6Od2nCuA",
+    "NK0tKg7lyAc"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -558,7 +570,12 @@
     "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
     "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
     "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-    "https://www.theverge.com/tech/1059462/best-things-installer-2026"
+    "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+    "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -667,6 +684,10 @@
     "https://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack",
     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
     "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+    "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04"
   ]
 }
