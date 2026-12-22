@@ -166,7 +166,12 @@
     "2612.13841",
     "2612.19990",
     "2612.29558",
-    "2612.31059"
+    "2612.31059",
+    "2612.31544",
+    "2612.33947",
+    "2612.33907",
+    "2612.35146",
+    "2612.35234"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -338,7 +343,12 @@
     "https://www.producthunt.com/products/raycast",
     "https://www.producthunt.com/products/descript",
     "https://www.producthunt.com/products/screpy",
-    "https://www.producthunt.com/products/agentweb-3"
+    "https://www.producthunt.com/products/agentweb-3",
+    "https://www.producthunt.com/products/string-3",
+    "https://www.producthunt.com/products/kimi-ai-assistant",
+    "https://www.producthunt.com/products/shopify",
+    "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+    "https://simonwillison.net/2026/Dec/21/claude-5-6/"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -409,7 +419,9 @@
     "_ZH7srJVw20",
     "wbRudJPOFG4",
     "Ghu6Od2nCuA",
-    "NK0tKg7lyAc"
+    "NK0tKg7lyAc",
+    "3nAJje4NWtI",
+    "0n_zofxtdpM"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -575,7 +587,12 @@
     "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
     "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
     "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-    "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+    "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -688,6 +705,10 @@
     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
     "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04"
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+    "https://www.stepsecurity.io/blog/pymilvus-compromised-pypi-3-0-6-credential-stealer",
+    "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+    "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+    "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
   ]
 }
