@@ -176,7 +176,12 @@
     "2612.30616",
     "2612.36561",
     "2612.36271",
-    "2612.34425"
+    "2612.34425",
+    "2612.39690",
+    "2612.39766",
+    "2612.32044",
+    "2612.39322",
+    "2612.34004"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -358,7 +363,12 @@
     "https://www.producthunt.com/products/osaurus",
     "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
     "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
-    "https://simonwillison.net/2026/Dec/22/llm-anthropic/"
+    "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+    "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+    "https://www.producthunt.com/products/fastdive",
+    "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+    "https://www.producthunt.com/products/n8n-io",
+    "https://www.producthunt.com/products/railway-2"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -434,7 +444,9 @@
     "0n_zofxtdpM",
     "lVLinQ9gveU",
     "ZEheHVY89Iw",
-    "EgWnOHcr_XQ"
+    "EgWnOHcr_XQ",
+    "Nm6s_3kwdZw",
+    "ZbZjO1Qodh0"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -610,7 +622,12 @@
     "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
     "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
     "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-    "https://openai.com/index/chatgpt-financial-services-updates"
+    "https://openai.com/index/chatgpt-financial-services-updates",
+    "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -731,6 +748,10 @@
     "https://www.stepsecurity.io/blog/fake-ai-agent-skills-topped-skills-sh-and-dropped-a-windows-infostealer",
     "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
     "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-    "https://snyk.io/blog/nemesiis-changed-patch-to-worm-clock-snyk-api-web/"
+    "https://snyk.io/blog/nemesiis-changed-patch-to-worm-clock-snyk-api-web/",
+    "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "https://snyk.io/blog/snyk-partners-with-cmu-cylab/",
+    "https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer/",
+    "https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/"
   ]
 }
