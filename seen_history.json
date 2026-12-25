@@ -181,7 +181,12 @@
     "2612.39766",
     "2612.32044",
     "2612.39322",
-    "2612.34004"
+    "2612.34004",
+    "2612.40954",
+    "2612.37326",
+    "2612.40502",
+    "2612.41432",
+    "2612.41291"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -368,7 +373,12 @@
     "https://www.producthunt.com/products/fastdive",
     "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
     "https://www.producthunt.com/products/n8n-io",
-    "https://www.producthunt.com/products/railway-2"
+    "https://www.producthunt.com/products/railway-2",
+    "https://www.producthunt.com/products/neutrino-2",
+    "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+    "https://www.producthunt.com/products/hey-mint",
+    "https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/",
+    "https://www.producthunt.com/products/vercel"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -446,7 +456,8 @@
     "ZEheHVY89Iw",
     "EgWnOHcr_XQ",
     "Nm6s_3kwdZw",
-    "ZbZjO1Qodh0"
+    "ZbZjO1Qodh0",
+    "STDkVQCNCBM"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -627,7 +638,12 @@
     "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
     "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
     "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-    "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+    "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -752,6 +768,8 @@
     "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
     "https://snyk.io/blog/snyk-partners-with-cmu-cylab/",
     "https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer/",
-    "https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/"
+    "https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/",
+    "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+    "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin"
   ]
 }
