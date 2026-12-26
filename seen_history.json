@@ -186,7 +186,12 @@
     "2612.37326",
     "2612.40502",
     "2612.41432",
-    "2612.41291"
+    "2612.41291",
+    "2612.41052",
+    "2507.14503",
+    "2612.38130",
+    "2612.41450",
+    "2612.34295"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -378,7 +383,12 @@
     "https://simonwillison.net/2026/Dec/24/dbshare-town/",
     "https://www.producthunt.com/products/hey-mint",
     "https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/",
-    "https://www.producthunt.com/products/vercel"
+    "https://www.producthunt.com/products/vercel",
+    "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+    "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+    "https://www.producthunt.com/products/google",
+    "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/",
+    "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -643,7 +653,9 @@
     "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
     "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
     "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-    "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -770,6 +782,7 @@
     "https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer/",
     "https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/",
     "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
-    "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin"
+    "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
+    "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
   ]
 }
