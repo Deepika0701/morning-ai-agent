@@ -191,7 +191,12 @@
     "2507.14503",
     "2612.38130",
     "2612.41450",
-    "2612.34295"
+    "2612.34295",
+    "2612.34280",
+    "2612.41229",
+    "2612.41084",
+    "2612.37025",
+    "2612.35130"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -388,7 +393,12 @@
     "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
     "https://www.producthunt.com/products/google",
     "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/",
-    "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/"
+    "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/",
+    "https://www.producthunt.com/products/tower-of-hn",
+    "https://www.producthunt.com/products/learning-loop-lab",
+    "https://www.producthunt.com/products/reverse-api-engineer",
+    "https://www.producthunt.com/products/t3-code",
+    "https://www.producthunt.com/products/kineforge-walker"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -467,7 +477,8 @@
     "EgWnOHcr_XQ",
     "Nm6s_3kwdZw",
     "ZbZjO1Qodh0",
-    "STDkVQCNCBM"
+    "STDkVQCNCBM",
+    "qOfnhYx45o0"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -655,7 +666,9 @@
     "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
     "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
     "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-    "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+    "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -783,6 +796,7 @@
     "https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/",
     "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
     "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
-    "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+    "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm"
   ]
 }
