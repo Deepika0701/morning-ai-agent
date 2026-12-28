@@ -196,7 +196,12 @@
     "2612.41229",
     "2612.41084",
     "2612.37025",
-    "2612.35130"
+    "2612.35130",
+    "2612.41448",
+    "2612.40750",
+    "2612.37545",
+    "2612.27098",
+    "2612.41334"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -398,7 +403,12 @@
     "https://www.producthunt.com/products/learning-loop-lab",
     "https://www.producthunt.com/products/reverse-api-engineer",
     "https://www.producthunt.com/products/t3-code",
-    "https://www.producthunt.com/products/kineforge-walker"
+    "https://www.producthunt.com/products/kineforge-walker",
+    "https://www.producthunt.com/products/claude",
+    "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+    "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+    "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+    "https://www.producthunt.com/products/elevenlabs"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -478,7 +488,8 @@
     "Nm6s_3kwdZw",
     "ZbZjO1Qodh0",
     "STDkVQCNCBM",
-    "qOfnhYx45o0"
+    "qOfnhYx45o0",
+    "Fmz0Fp_j188"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -668,7 +679,11 @@
     "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
     "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
     "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-    "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -797,6 +812,7 @@
     "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
     "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
     "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-    "https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm"
+    "https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm",
+    "https://www.stepsecurity.io/blog/0chain-ci-incident-self-hosted-runner-secrets"
   ]
 }
