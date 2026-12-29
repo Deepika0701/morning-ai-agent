@@ -201,7 +201,12 @@
     "2612.40750",
     "2612.37545",
     "2612.27098",
-    "2612.41334"
+    "2612.41334",
+    "2612.37771",
+    "2612.44391",
+    "2612.44940",
+    "2612.45387",
+    "2612.32309"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -408,7 +413,12 @@
     "https://simonwillison.net/2026/Dec/27/git-repos-static/",
     "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
     "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-    "https://www.producthunt.com/products/elevenlabs"
+    "https://www.producthunt.com/products/elevenlabs",
+    "https://www.producthunt.com/products/trinkets",
+    "https://www.producthunt.com/products/nuko",
+    "https://www.producthunt.com/products/nvidia",
+    "https://www.producthunt.com/products/step-3-5-flash",
+    "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -489,7 +499,9 @@
     "ZbZjO1Qodh0",
     "STDkVQCNCBM",
     "qOfnhYx45o0",
-    "Fmz0Fp_j188"
+    "Fmz0Fp_j188",
+    "RG5qK3J2fzs",
+    "G-b0y9UmtNA"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -683,7 +695,12 @@
     "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
     "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
     "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -813,6 +830,9 @@
     "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
     "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
     "https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm",
-    "https://www.stepsecurity.io/blog/0chain-ci-incident-self-hosted-runner-secrets"
+    "https://www.stepsecurity.io/blog/0chain-ci-incident-self-hosted-runner-secrets",
+    "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure",
+    "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+    "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
   ]
 }
