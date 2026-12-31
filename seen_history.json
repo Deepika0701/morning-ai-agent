@@ -211,7 +211,12 @@
     "2612.46990",
     "2612.46915",
     "2612.45986",
-    "2612.43893"
+    "2612.43893",
+    "2612.46094",
+    "2612.46057",
+    "2612.47762",
+    "2612.47778",
+    "2612.45616"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -428,7 +433,12 @@
     "https://www.producthunt.com/products/minicpm-4-0",
     "https://simonwillison.net/2026/Dec/30/jarvis/",
     "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-    "https://www.producthunt.com/products/workflou"
+    "https://www.producthunt.com/products/workflou",
+    "https://www.producthunt.com/products/unsloth",
+    "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/",
+    "https://www.producthunt.com/products/0security",
+    "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+    "https://simonwillison.net/2026/Dec/30/helen-toner/"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -718,7 +728,12 @@
     "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
     "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
     "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-    "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+    "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -853,6 +868,10 @@
     "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
     "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
     "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-    "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "https://www.stepsecurity.io/blog/bytedance-ui-tars-cve-2026-81735-filesystem-server-escape",
+    "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+    "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+    "https://snyk.io/blog/best-of-snyk-content-2026-proof-is-in-the-pudding/"
   ]
 }
