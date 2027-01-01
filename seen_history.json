@@ -216,7 +216,12 @@
     "2612.46057",
     "2612.47762",
     "2612.47778",
-    "2612.45616"
+    "2612.45616",
+    "2612.47348",
+    "2609.37656",
+    "2612.51192",
+    "2612.47935",
+    "2612.49296"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -438,7 +443,12 @@
     "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/",
     "https://www.producthunt.com/products/0security",
     "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
-    "https://simonwillison.net/2026/Dec/30/helen-toner/"
+    "https://simonwillison.net/2026/Dec/30/helen-toner/",
+    "https://simonwillison.net/2027/Jan/1/ben-collins/",
+    "https://simonwillison.net/2026/Dec/31/unkernel/",
+    "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "https://www.producthunt.com/products/dotell",
+    "https://www.producthunt.com/products/vm-bridge"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -524,7 +534,9 @@
     "G-b0y9UmtNA",
     "e6GHlIMnPZ4",
     "-i8fNh5GXLI",
-    "I0FtrWmzwQg"
+    "I0FtrWmzwQg",
+    "NljjYWP_4g0",
+    "DOPeobaeRp4"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -733,7 +745,10 @@
     "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
     "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
     "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-    "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+    "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
@@ -872,6 +887,9 @@
     "https://www.stepsecurity.io/blog/bytedance-ui-tars-cve-2026-81735-filesystem-server-escape",
     "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
     "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
-    "https://snyk.io/blog/best-of-snyk-content-2026-proof-is-in-the-pudding/"
+    "https://snyk.io/blog/best-of-snyk-content-2026-proof-is-in-the-pudding/",
+    "https://www.stepsecurity.io/blog/malicious-mcp-packages-pypi-two-wallet-stealer-campaigns",
+    "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing",
+    "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
   ]
 }
