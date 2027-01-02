@@ -221,7 +221,12 @@
     "2609.37656",
     "2612.51192",
     "2612.47935",
-    "2612.49296"
+    "2612.49296",
+    "2612.36489",
+    "2612.49288",
+    "2612.41929",
+    "2612.48018",
+    "2612.49973"
   ],
   "tools": [
     "https://github.com/openai/codex-security",
@@ -448,7 +453,12 @@
     "https://simonwillison.net/2026/Dec/31/unkernel/",
     "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
     "https://www.producthunt.com/products/dotell",
-    "https://www.producthunt.com/products/vm-bridge"
+    "https://www.producthunt.com/products/vm-bridge",
+    "https://simonwillison.net/2027/Jan/2/trivial/",
+    "https://github.com/veracust-HQ/sieveroute",
+    "https://snaipr.com/",
+    "https://tailr-oxzj.onrender.com/",
+    "https://orangestudiogo.pages.dev/petcall"
   ],
   "interviews": [
     "SeGUXN8XIu8",
@@ -536,7 +546,9 @@
     "-i8fNh5GXLI",
     "I0FtrWmzwQg",
     "NljjYWP_4g0",
-    "DOPeobaeRp4"
+    "DOPeobaeRp4",
+    "kV22Y7K63JY",
+    "cQCmdnECgnw"
   ],
   "news": [
     "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
@@ -748,7 +760,12 @@
     "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
     "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
     "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-    "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+    "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "https://arxiv.org/abs/2612.49265",
+    "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "https://timjansen.id/p/feed/post/21"
   ],
   "security": [
     "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
